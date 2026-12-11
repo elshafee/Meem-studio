@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ميم استوديو | Meem Studio</title>
+  <meta name="description" content="Meem Studio: art, calligraphy, the Meem Store, and educational workshops." />
+  <link rel="icon" href="assets/brand/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="header">
+    <nav class="nav container">
+      <a href="#" class="brand">
+        <img src="assets/brand/logo.png" alt="Meem Studio logo" />
+        <span data-ar>ميم استوديو</span><span data-en>Meem Studio</span>
+      </a>
+      <ul>
+        <li><a href="#about"><span data-ar>من نحن</span><span data-en>About</span></a></li>
+        <li><a href="#shop"><span data-ar>المتجر</span><span data-en>Shop</span></a></li>
+        <li><a href="#workshops"><span data-ar>الورش</span><span data-en>Workshops</span></a></li>
+        <li><a href="#reviews"><span data-ar>آراء عملائنا</span><span data-en>Reviews</span></a></li>
+        <li><a href="#contact"><span data-ar>تواصل</span><span data-en>Contact</span></a></li>
+      </ul>
+      <button class="lang-btn" id="langToggle">EN</button>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <p class="eyebrow"><span data-ar>فن · خط · عمارة</span><span data-en>Art · Calligraphy · Architecture</span></p>
+        <h1>
+          <span data-ar>فنٌّ يحمل المعنى،<br />وتعلّمٌ يصنع الأثر</span>
+          <span data-en>Art with meaning,<br />learning that leaves a mark</span>
+        </h1>
+        <p>
+          <span data-ar>متجر ميم وورش تعليمية في الفن والخط، من معمارية وباحثة وفنانة.</span>
+          <span data-en>The Meem Store and educational workshops in art and calligraphy, by an architect, researcher and artist.</span>
+        </p>
+        <div class="hero-actions">
+          <a href="#shop" class="btn btn-primary"><span data-ar>تصفّح المتجر</span><span data-en>Browse the shop</span></a>
+          <a href="#workshops" class="btn btn-ghost"><span data-ar>الورش القادمة</span><span data-en>Upcoming workshops</span></a>
+        </div>
+      </div>
+      <img class="hero-logo" src="assets/brand/logo.png" alt="Meem Studio" />
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="container about-grid">
+      <div>
+        <div class="section-head" style="text-align:start"><h2><span data-ar>من نحن</span><span data-en>About</span></h2></div>
+        <p>
+          <span data-ar>ميم استوديو مساحة تجمع بين العمارة والفن والبحث والتعليم. نصنع منتجات فنية تحمل قيمنا، ونقدّم ورشًا تعليمية تُلهم وتبني المهارة. <!-- TODO: full founder story --></span>
+          <span data-en>Meem Studio brings together architecture, art, research and teaching. We make art products that carry our values, and run workshops that inspire and build skill. <!-- TODO: full founder story --></span>
+        </p>
+        <div class="roles">
+          <span><span data-ar>معمارية</span><span data-en>Architect</span></span>
+          <span><span data-ar>باحثة</span><span data-en>Researcher</span></span>
+          <span><span data-ar>معيدة</span><span data-en>Teaching Assistant</span></span>
+          <span><span data-ar>فنانة</span><span data-en>Artist</span></span>
+          <span><span data-ar>صانعة بودكاست</span><span data-en>Podcaster</span></span>
+        </div>
+      </div>
+      <div class="about-visual">م</div>
+    </div>
+  </section>
+
+  <!-- Shop -->
+  <section id="shop" class="alt">
+    <div class="container">
+      <div class="section-head">
+        <h2><span data-ar>متجر ميم</span><span data-en>Meem Store</span></h2>
+        <p><span data-ar>مختارات من مجموعاتنا</span><span data-en>Selected from our collections</span></p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="card-img"><span data-ar>صورة المنتج</span><span data-en>Product photo</span></div>
+          <div class="card-body"><span class="tag"><span data-ar>مجموعة فطرة</span><span data-en>Fitra Collection</span></span>
+            <h3><span data-ar>اسم المنتج</span><span data-en>Product name</span></h3><p><span data-ar>وصف قصير للمنتج</span><span data-en>Short product description</span></p></div>
+        </article>
+        <article class="card">
+          <div class="card-img"><span data-ar>صورة المنتج</span><span data-en>Product photo</span></div>
+          <div class="card-body"><span class="tag"><span data-ar>خط</span><span data-en>Calligraphy</span></span>
+            <h3><span data-ar>لوحة خط</span><span data-en>Calligraphy print</span></h3><p><span data-ar>وصف قصير للمنتج</span><span data-en>Short product description</span></p></div>
+        </article>
+        <article class="card">
+          <div class="card-img"><span data-ar>صورة المنتج</span><span data-en>Product photo</span></div>
+          <div class="card-body"><span class="tag"><span data-ar>سيدنا النبي ﷺ</span><span data-en>The Prophet ﷺ</span></span>
+            <h3><span data-ar>اسم المنتج</span><span data-en>Product name</span></h3><p><span data-ar>وصف قصير للمنتج</span><span data-en>Short product description</span></p></div>
+        </article>
+      </div>
+      <p style="text-align:center;margin-top:2.5rem">
+        <a href="https://www.instagram.com/meem.studioo1" target="_blank" rel="noopener" class="btn btn-primary"><span data-ar>للطلب راسلنا</span><span data-en>Message us to order</span></a>
+      </p>
+    </div>
+  </section>
+
+  <!-- Workshops -->
+  <section id="workshops">
+    <div class="container">
+      <div class="section-head">
+        <h2><span data-ar>الورش التعليمية</span><span data-en>Workshops</span></h2>
+        <p><span data-ar>تعلّم، جرّب، واصنع</span><span data-en>Learn, try, and create</span></p>
+      </div>
+      <div class="workshop">
+        <div class="date">--<br /><small><span data-ar>قريبًا</span><span data-en>Soon</span></small></div>
+        <div><h3><span data-ar>ورشة الخط العربي</span><span data-en>Arabic Calligraphy Workshop</span></h3>
+          <p><span data-ar>التفاصيل والموعد قريبًا</span><span data-en>Details and date coming soon</span></p></div>
+        <a href="#contact" class="btn btn-ghost"><span data-ar>سجّل اهتمامك</span><span data-en>Register interest</span></a>
+      </div>
+      <div class="workshop">
+        <div class="date">--<br /><small><span data-ar>قريبًا</span><span data-en>Soon</span></small></div>
+        <div><h3><span data-ar>تحديات ميم</span><span data-en>Meem Challenges</span></h3>
+          <p><span data-ar>تحديات فنية مع مجتمع ميم</span><span data-en>Art challenges with the Meem community</span></p></div>
+        <a href="#contact" class="btn btn-ghost"><span data-ar>انضم</span><span data-en>Join</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section id="reviews" class="alt">
+    <div class="container">
+      <div class="section-head"><h2><span data-ar>آراء عملائنا</span><span data-en>What our customers say</span></h2></div>
+      <div class="cards">
+        <blockquote><span data-ar>نص رأي العميل هنا.</span><span data-en>Customer review text here.</span><footer><span data-ar>اسم العميل</span><span data-en>Customer name</span></footer></blockquote>
+        <blockquote><span data-ar>نص رأي العميل هنا.</span><span data-en>Customer review text here.</span><footer><span data-ar>اسم العميل</span><span data-en>Customer name</span></footer></blockquote>
+        <blockquote><span data-ar>نص رأي العميل هنا.</span><span data-en>Customer review text here.</span><footer><span data-ar>اسم العميل</span><span data-en>Customer name</span></footer></blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2><span data-ar>لنبقَ على تواصل</span><span data-en>Let's stay in touch</span></h2>
+      <p><span data-ar>للطلبات والاستفسارات والتسجيل في الورش</span><span data-en>For orders, questions and workshop registration</span></p>
+      <a class="btn" href="https://www.instagram.com/meem.studioo1" target="_blank" rel="noopener">Instagram</a>
+      <a class="btn" href="https://www.facebook.com/people/Meem-Studio-%D9%85%D9%8A%D9%85-%D8%A7%D8%B3%D8%AA%D9%88%D8%AF%D9%8A%D9%88/100066803746949" target="_blank" rel="noopener">Facebook</a>
+    </div>
+  </section>
+
+  <footer class="site">
+    <img src="assets/brand/logo.png" alt="" />
+    © <span id="year"></span> <span data-ar>ميم استوديو</span><span data-en>Meem Studio</span>
+  </footer>
+
+  <script>
+    const html = document.documentElement, btn = document.getElementById('langToggle');
+    function setLang(l) {
+      html.lang = l; html.dir = l === 'ar' ? 'rtl' : 'ltr';
+      btn.textContent = l === 'ar' ? 'EN' : 'ع';
+      localStorage.setItem('lang', l);
+    }
+    btn.onclick = () => setLang(html.lang === 'ar' ? 'en' : 'ar');
+    setLang(localStorage.getItem('lang') || 'ar');
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
